@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuxCuts — Premium Barbershop</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-logo">LUXCUTS</div>
+  <div class="loader-tagline">Premium Grooming Experience</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">LUXCUTS</div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <button class="nav-cta book-trigger"><span>Book Now</span></button>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-sweep"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Premium Barbershop — Est. 2015</div>
+    <h1 class="hero-title">
+      <span class="hero-line">PRECISION.</span>
+      <span class="hero-line">STYLE.</span>
+      <span class="hero-line">CONFIDENCE.</span>
+    </h1>
+    <p class="hero-sub">Luxury grooming crafted for modern gentlemen.</p>
+    <div class="hero-btns">
+      <a href="#" class="btn-gold book-trigger">Book Appointment</a>
+      <a href="#services" class="btn-outline">View Services</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span class="marquee-item">Precision Cuts</span>
+    <span class="marquee-item">Expert Fades</span>
+    <span class="marquee-item">Beard Grooming</span>
+    <span class="marquee-item">Hot Towel Shave</span>
+    <span class="marquee-item">VIP Experience</span>
+    <span class="marquee-item">Luxury Grooming</span>
+    <span class="marquee-item">Precision Cuts</span>
+    <span class="marquee-item">Expert Fades</span>
+    <span class="marquee-item">Beard Grooming</span>
+    <span class="marquee-item">Hot Towel Shave</span>
+    <span class="marquee-item">VIP Experience</span>
+    <span class="marquee-item">Luxury Grooming</span>
+  </div>
+</div>
+
+<!-- TRUSTED -->
+<div class="trusted reveal">
+  <div class="trusted-label">Trusted By & Recognised</div>
+  <div class="trusted-grid">
+    <div class="trusted-item"><i class="fas fa-award"></i><span>Best Barbershop 2024</span></div>
+    <div class="trusted-item"><i class="fas fa-star"></i><span>GQ Grooming Award</span></div>
+    <div class="trusted-item"><i class="fas fa-certificate"></i><span>Forbes Lifestyle</span></div>
+    <div class="trusted-item"><i class="fas fa-trophy"></i><span>Luxury Brand of Year</span></div>
+    <div class="trusted-item"><i class="fas fa-gem"></i><span>Elite Partner</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-header reveal">
+    <span class="section-tag">What We Offer</span>
+    <h2 class="section-title">OUR SERVICES</h2>
+    <p class="section-sub">Every service is a craft. Every visit is an experience tailored to perfection.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal delay-1">
+      <div class="service-num">01</div>
+      <div class="service-icon"><i class="fas fa-cut"></i></div>
+      <h3>Precision Haircut</h3>
+      <p>Precision cuts tailored to your face shape, lifestyle, and personal style by master barbers.</p>
+      <div class="service-price">From $35</div>
+      <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <div class="service-card reveal delay-2">
+      <div class="service-num">02</div>
+      <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+      <h3>Beard Trim</h3>
+      <p>Expert beard shaping and grooming to define your look with clean lines and sharp edges.</p>
+      <div class="service-price">From $25</div>
+      <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <div class="service-card reveal delay-3">
+      <div class="service-num">03</div>
+      <div class="service-icon"><i class="fas fa-magic"></i></div>
+      <h3>Skin Fade</h3>
+      <p>Flawless gradient fades blended to perfection. Clean, modern, and timeless.</p>
+      <div class="service-price">From $40</div>
+      <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <div class="service-card reveal delay-1">
+      <div class="service-num">04</div>
+      <div class="service-icon"><i class="fas fa-fire"></i></div>
+      <h3>Hot Towel Shave</h3>
+      <p>A classic luxury shave ritual with hot towels, premium oils, and straight razor precision.</p>
+      <div class="service-price">From $50</div>
+      <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <div class="service-card reveal delay-2">
+      <div class="service-num">05</div>
+      <div class="service-icon"><i class="fas fa-wind"></i></div>
+      <h3>Hair Styling</h3>
+      <p>Professional styling with premium products to keep your look sharp all day long.</p>
+      <div class="service-price">From $30</div>
+      <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+    <div class="service-card reveal delay-3">
+      <div class="service-num">06</div>
+      <div class="service-icon"><i class="fas fa-crown"></i></div>
+      <h3>VIP Grooming</h3>
+      <p>The full experience — cut, beard, shave, styling, and luxury treatment in one session.</p>
+      <div class="service-price">From $120</div>
+      <div class="service-arrow"><i class="fas fa-arrow-right"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- LARGE TEXT SCROLL -->
+<div class="text-scroll-section" aria-hidden="true">
+  <div class="text-scroll-track">
+    <span class="text-scroll-item">MASTER BARBERS</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+    <span class="text-scroll-item">LUXURY GROOMING</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+    <span class="text-scroll-item">PRECISION FADES</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+    <span class="text-scroll-item">NEW YORK</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+    <span class="text-scroll-item">MASTER BARBERS</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+    <span class="text-scroll-item">LUXURY GROOMING</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+    <span class="text-scroll-item">PRECISION FADES</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+    <span class="text-scroll-item">NEW YORK</span>
+    <span class="text-scroll-item"><span class="highlight">✦</span></span>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="gallery-header reveal">
+    <span class="section-tag">Our Work</span>
+    <h2 class="section-title">GALLERY SHOWCASE</h2>
+  </div>
+  <div class="bento reveal">
+    <div class="bento-item bento-1"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80" alt="Premium haircut"></div>
+    <div class="bento-item bento-2"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=80" alt="Barber tools"></div>
+    <div class="bento-item bento-3"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&q=80" alt="Beard grooming"></div>
+    <div class="bento-item bento-4"><img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?w=1000&q=80" alt="Dark barber interior"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about">
+    <div class="about-img reveal-left">
+      <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?w=800&q=80" alt="About LuxCuts">
+      <div class="about-img-frame"></div>
+      <div class="about-badge"><div class="num">10+</div><div class="txt">Years of<br>Mastery</div></div>
+    </div>
+    <div class="about-content reveal-right">
+      <span class="section-tag">Our Story</span>
+      <h2 class="section-title">CRAFTSMANSHIP<br>IS OUR CODE</h2>
+      <div class="gold-line"></div>
+      <p>LuxCuts was born from a simple belief — every man deserves to look and feel his absolute best. We didn't open a barbershop. We built a sanctuary for the modern gentleman.</p>
+      <p>Our master barbers bring decades of combined experience, trained in the finest grooming techniques from London to New York. Every cut is intentional. Every shave is ceremonial.</p>
+      <p>We use only the most premium products — hand-selected blends that protect your skin and elevate your style. Because at LuxCuts, the details are everything.</p>
+      <div style="margin-top:40px;"><a href="#" class="btn-gold book-trigger">Experience LuxCuts</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats reveal">
+  <div class="stats-grid">
+    <div class="stat-item"><div class="stat-num" data-target="10">0</div><div class="stat-label">Years Experience</div></div>
+    <div class="stat-item"><div class="stat-num" data-target="15000">0</div><div class="stat-label">Happy Clients</div></div>
+    <div class="stat-item"><div class="stat-num" data-target="49" data-decimal="true">0</div><div class="stat-label">Star Rating</div></div>
+    <div class="stat-item"><div class="stat-num" data-target="500">0</div><div class="stat-label">Premium Reviews</div></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="team-header reveal">
+    <span class="section-tag">The Experts</span>
+    <h2 class="section-title">MEET THE TEAM</h2>
+    <p class="section-sub" style="margin:0 auto;">Master barbers with passion, precision, and years of craft behind every cut.</p>
+  </div>
+  <div class="team-grid reveal">
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1540569014015-19a7be504e3a?w=600&q=80" alt="Marcus Reid">
+      <div class="team-overlay">
+        <div class="team-name">Marcus Reid</div>
+        <div class="team-role">Master Barber & Founder</div>
+        <div class="team-socials">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=80" alt="James Carter">
+      <div class="team-overlay">
+        <div class="team-name">James Carter</div>
+        <div class="team-role">Fade Specialist</div>
+        <div class="team-socials">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Leon Davis">
+      <div class="team-overlay">
+        <div class="team-name">Leon Davis</div>
+        <div class="team-role">Beard & Shave Expert</div>
+        <div class="team-socials">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80" alt="Alex Monroe">
+      <div class="team-overlay">
+        <div class="team-name">Alex Monroe</div>
+        <div class="team-role">VIP Grooming Artist</div>
+        <div class="team-socials">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="test-header reveal">
+    <span class="section-tag">Client Reviews</span>
+    <h2 class="section-title">WHAT THEY SAY</h2>
+  </div>
+  <div class="test-grid reveal">
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Honestly the best barbershop experience I've ever had. The atmosphere is incredible, the team is professional, and my fade was absolutely flawless."</p>
+      <div class="test-client">
+        <img class="test-avatar" src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=100&q=80" alt="Client">
+        <div><div class="test-name">Daniel W.</div><div class="test-location">New York, USA</div></div>
+      </div>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"LuxCuts is not just a haircut — it's a full experience. The hot towel shave alone is worth every penny. I won't go anywhere else."</p>
+      <div class="test-client">
+        <img class="test-avatar" src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=100&q=80" alt="Client">
+        <div><div class="test-name">Michael T.</div><div class="test-location">London, UK</div></div>
+      </div>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Marcus transformed my look completely. I walked in unsure and walked out feeling like a completely different man. Premium service, premium results."</p>
+      <div class="test-client">
+        <img class="test-avatar" src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=100&q=80" alt="Client">
+        <div><div class="test-name">Ryan K.</div><div class="test-location">Dubai, UAE</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="pricing-header reveal">
+    <span class="section-tag">Investment</span>
+    <h2 class="section-title">PRICING PLANS</h2>
+    <p class="section-sub" style="margin:0 auto;">Transparent pricing. Premium results. No surprises.</p>
+  </div>
+  <div class="pricing-grid reveal">
+    <div class="price-card">
+      <div class="price-name">Standard Cut</div>
+      <div class="price-desc">The Essential</div>
+      <div class="price-amount"><sup>$</sup>35<small>/visit</small></div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i>Precision haircut</li>
+        <li><i class="fas fa-check"></i>Scalp massage</li>
+        <li><i class="fas fa-check"></i>Style consultation</li>
+        <li><i class="fas fa-check"></i>Finishing product</li>
+      </ul>
+      <a href="#" class="btn-outline book-trigger" style="display:block;text-align:center;">Book Now</a>
+    </div>
+    <div class="price-card featured">
+      <div class="price-name">Premium Grooming</div>
+      <div class="price-desc">The Signature</div>
+      <div class="price-amount"><sup>$</sup>75<small>/visit</small></div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i>Everything in Standard</li>
+        <li><i class="fas fa-check"></i>Beard trim & shape</li>
+        <li><i class="fas fa-check"></i>Hot towel treatment</li>
+        <li><i class="fas fa-check"></i>Skin fade</li>
+        <li><i class="fas fa-check"></i>Premium products</li>
+      </ul>
+      <a href="#" class="btn-gold book-trigger" style="display:block;text-align:center;">Book Now</a>
+    </div>
+    <div class="price-card">
+      <div class="price-name">VIP Experience</div>
+      <div class="price-desc">The Full Ritual</div>
+      <div class="price-amount"><sup>$</sup>120<small>/visit</small></div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i>Everything in Premium</li>
+        <li><i class="fas fa-check"></i>Straight razor shave</li>
+        <li><i class="fas fa-check"></i>Face treatment</li>
+        <li><i class="fas fa-check"></i>Hair styling session</li>
+        <li><i class="fas fa-check"></i>Complimentary drink</li>
+        <li><i class="fas fa-check"></i>Priority booking</li>
+      </ul>
+      <a href="#" class="btn-outline book-trigger" style="display:block;text-align:center;">Book Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="faq-header reveal">
+    <span class="section-tag">Questions</span>
+    <h2 class="section-title">FAQ</h2>
+  </div>
+  <div class="faq-container reveal">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do I need an appointment? <div class="faq-icon"><i class="fas fa-plus"></i></div></button>
+      <div class="faq-a"><p>We highly recommend booking in advance to secure your preferred time slot and barber. Walk-ins are welcome based on availability, but appointments guarantee your experience without waiting.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How long does a haircut take? <div class="faq-icon"><i class="fas fa-plus"></i></div></button>
+      <div class="faq-a"><p>A standard precision haircut takes approximately 45 minutes. Premium Grooming sessions run about 75 minutes, and our VIP Experience is a full 2-hour luxury ritual — never rushed.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What products do you use? <div class="faq-icon"><i class="fas fa-plus"></i></div></button>
+      <div class="faq-a"><p>We exclusively use premium grooming brands including American Crew, Baxter of California, and Oribe. All products are hand-selected for quality, performance, and the health of your hair and skin.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do you offer beard services? <div class="faq-icon"><i class="fas fa-plus"></i></div></button>
+      <div class="faq-a"><p>Absolutely. Our beard specialists offer shaping, trimming, hot towel treatments, and straight razor detailing. Beard services can be booked standalone or as part of our Premium and VIP packages.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Can I book online? <div class="faq-icon"><i class="fas fa-plus"></i></div></button>
+      <div class="faq-a"><p>Yes — online booking is available 24/7. Simply click the Book Appointment button, choose your service and preferred barber, pick your time slot, and you're confirmed instantly.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CTA -->
+<section class="booking-cta" id="booking">
+  <div class="booking-cta-bg"></div>
+  <div class="booking-cta-glow"></div>
+  <div class="particles" id="particles"></div>
+  <div class="booking-cta-content reveal">
+    <span class="section-tag" style="display:block;margin-bottom:16px;">Ready?</span>
+    <h2>BOOK YOUR<br>NEXT LOOK.</h2>
+    <p>Your transformation is one appointment away.</p>
+    <a href="#" class="btn-gold book-trigger" style="font-size:11px;padding:20px 56px;">Reserve Your Appointment</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">LUXCUTS</div>
+      <p class="footer-desc">Premium grooming for the modern gentleman. Where craft meets luxury, and every visit is an experience.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Opening Hours</h4>
+      <ul>
+        <li>Monday – Friday<br>9:00 AM – 8:00 PM</li>
+        <li>Saturday<br>8:00 AM – 9:00 PM</li>
+        <li>Sunday<br>10:00 AM – 6:00 PM</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>123 Grooming Ave<br>New York, NY 10001</li>
+        <li>+1 (212) 555-0198</li>
+        <li>hello@luxcuts.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 LuxCuts. All rights reserved.</p>
+    <span>Precision. Style. Confidence.</span>
+  </div>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="bookingModal">
+  <div class="modal-container">
+    <div class="modal-header">
+      <h3>BOOK APPOINTMENT</h3>
+      <button class="modal-close" id="closeModalBtn"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="modalBody">
+      <form id="bookingForm">
+        <div class="form-group">
+          <label>Select Service</label>
+          <div class="service-selector" id="serviceSelector">
+            <div class="service-option" data-service="Precision Haircut" data-price="35">Precision Haircut — $35</div>
+            <div class="service-option" data-service="Beard Trim" data-price="25">Beard Trim — $25</div>
+            <div class="service-option" data-service="Skin Fade" data-price="40">Skin Fade — $40</div>
+            <div class="service-option" data-service="Hot Towel Shave" data-price="50">Hot Towel Shave — $50</div>
+            <div class="service-option" data-service="Hair Styling" data-price="30">Hair Styling — $30</div>
+            <div class="service-option" data-service="VIP Grooming" data-price="120">VIP Grooming — $120</div>
+          </div>
+        </div>
+        <div class="price-preview">
+          <span>Total:</span>
+          <span id="pricePreview">$35</span>
+        </div>
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="fullName" placeholder="e.g., James Carter" required>
+        </div>
+        <div class="row-2">
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="email" placeholder="hello@domain.com" required>
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" id="phone" placeholder="+1 212 555 0198" required>
+          </div>
+        </div>
+        <div class="row-2">
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" id="bookingDate" required>
+          </div>
+          <div class="form-group">
+            <label>Time Slot</label>
+            <select id="timeSlot" required>
+              <option value="">Select</option>
+              <option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+              <option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option>
+              <option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option>
+              <option>6:00 PM</option><option>7:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="modal-btn">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
